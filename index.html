@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sabores de El Salvador</title>
+    <!-- CSS -->
+    <link rel="stylesheet" href="styles.css" />
+    <!-- ICONOS -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    />
+  </head>
+  <body>
+    <!-- =========================         NAVBAR    ========================== -->
+    <header>
+      <nav class="navbar">
+        <div class="logo">Sabores de El Salvador</div>
+        <!-- MENÚ HAMBURGUESA -->
+        <div class="menu-toggle" id="menu-toggle">
+          <i class="fa-solid fa-bars"></i>
+        </div>
+        <!-- MENÚ -->
+        <ul class="menu" id="menu">
+          <li><a href="#inicio">Inicio</a></li>
+          <li><a href="#nosotros">Nosotros</a></li>
+          <li><a href="#menu-comida">Menú</a></li>
+          <li><a href="#ingredientes">Ingredientes</a></li>
+          <li><a href="#reservas">Reservas</a></li>
+        </ul>
+      </nav>
+    </header>
+    <!-- =========================         HERO    ========================== -->
+    <section class="hero" id="inicio">
+      <div class="hero-content">
+        <h1>Gastronomía Salvadoreña</h1>
+        <p>Descubre los sabores tradicionales de El Salvador.</p>
+        <button class="btn" id="btnHero">Ver menú</button>
+      </div>
+    </section>
+    <!-- =========================         NOSOTROS    ========================== -->
+    <section class="nosotros" id="nosotros">
+      <h2 class="titulo">Restaurante de Mariscos</h2>
+      <div class="nosotros-container">
+        <div class="nosotros-texto">
+          <p>
+            Somos un referente de gastronomía salvadoreña
+             especializado en mariscos, nos distinguimos porque 
+            ofrecemos platillos preparados con ingredientes
+            frescos y recetas auténticas. Prueba nuestra crema de mariscos,
+            langostas rellenas, cocteles de camaron y concha en varias presentacionnes. 
+          </p>
+          <p>
+            Nuestro objetivo es preservar la cultura gastronómica salvadoreña y
+            compartirla con visitantes nacionales e internacionales.
+          </p>
+        </div>
+        <div class="nosotros-img">
+          <img src="img/restaurante.jfif" alt="Restaurante" />
+        </div>
+      </div>
+    </section>
+    <!-- =========================         MENÚ    ========================== -->
+    <section class="servicios" id="menu-comida">
+      <h2 class="titulo">Platillos Típicos de El Salvador</h2>
+      <div class="cards-container">
+        <!-- CARD 1 -->
+        <div class="card">
+          <img src="img/pupusas.jfif" alt="Pupusas" />
+          <div class="card-content">
+            <h3>Pupusas</h3>
+            <p>Tortillas rellenas de queso, frijoles, chicharrón o de lo que tu quieras</p>
+          </div>
+        </div>
+        <!-- CARD 2 -->
+        <div class="card">
+          <img src="img/yuca.jfif" alt="Yuca frita" />
+          <div class="card-content">
+            <h3>Yuca frita</h3>
+            <p>Yuca acompañada de curtido y salsa de tomate, chicharón o pepezca</p>
+          </div>
+        </div>
+        <!-- CARD 3 -->
+        <div class="card">
+          <img src="img/tamales.jfif" alt="Tamales" />
+          <div class="card-content">
+            <h3>Tamales</h3>
+            <p>Preparados con maíz y carne de pollo o cerdo envueltos en hojas de huerta.</p>
+          </div>
+        </div>
+        <!-- CARD 4 -->
+        <div class="card">
+          <img src="img/panes.jfif" alt="Panes con pollo" />
+          <div class="card-content">
+            <h3>Panes con pollo</h3>
+            <p>Tradicionales panes rellenos de pollo, vegetales y chilito.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- =========================         HISTORIA INGREDIENTES    ========================== -->
+    <section class="ingredientes" id="ingredientes">
+      <h2 class="titulo">Historia de los Ingredientes</h2>
+      <div class="ingredientes-container">
+        <div class="ingrediente-box">
+          <h3> Maíz</h3>
+          <p>
+            El maíz es uno de los ingredientes más importantes de la cocina
+            salvadoreña y ha sido utilizado desde tiempos indígenas.
+          </p>
+        </div>
+        <div class="ingrediente-box">
+          <h3> Queso</h3>
+          <p>
+            El queso es esencial en las pupusas y otros platillos típicos
+            tradicionales del país.
+          </p>
+        </div>
+        <div class="ingrediente-box">
+          <h3> Curtido</h3>
+          <p>
+            El curtido acompaña muchos alimentos típicos y aporta un sabor
+            especial a la gastronomía salvadoreña.
+          </p>
+        </div>
+      </div>
+    </section>
+    <!-- =========================         FORMULARIO    ========================== -->
+    <section class="contacto" id="reservas">
+      <h2 class="titulo">Reserva de Mesa</h2>
+      <form id="formulario">
+        <input type="text" id="nombre" placeholder="Nombre completo" />
+        <input type="email" id="correo" placeholder="Correo electrónico" />
+        <input type="number" id="personas" placeholder="Número de personas" />
+        <textarea id="mensaje" placeholder="Escribe una observación"></textarea>
+        <button type="submit" class="btn">Reservar mesa</button>
+      </form>
+    </section>
+    <!-- =========================         FOOTER    ========================== -->
+    <footer>
+      <div class="redes">
+        <i class="fa-brands fa-facebook"></i>
+        <i class="fa-brands fa-instagram"></i>
+        <i class="fa-brands fa-x-twitter"></i>
+      </div>
+      <p>© 2026 Sabores de El Salvador</p>
+      <p>Proyecto de Desarrollo Frontend</p>
+    </footer>
+    <!-- JAVASCRIPT -->
+    <script src="script.js"></script>
+  </body>
+</html>
+
+
